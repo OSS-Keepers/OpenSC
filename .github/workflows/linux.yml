@@ -12,6 +12,7 @@ on:
       - doc/**
       - configure.ac
   push:
+  workflow_dispatch:
 
 permissions:
   contents: read  #  to fetch code (actions/checkout)

@@ -79,7 +79,7 @@ else
 		CONFIGURE_FLAGS="$CONFIGURE_FLAGS --disable-openssl"
 	fi
 	if [ "$1" == "no-readers" ]; then
-		CONFIGURE_FLAGS="$CONFIGURE_FLAGS --disable-pcsc --disable-cryptotokenkit --disable-openct --disable-ctapi --disable-tests"
+		CONFIGURE_FLAGS="$CONFIGURE_FLAGS --disable-pcsc --disable-cryptotokenkit --disable-openct --disable-ctapi"
 	fi
 	export CFLAGS="-DDEBUG_PROFILE=1 $CFLAGS"
 	./configure $CONFIGURE_FLAGS
